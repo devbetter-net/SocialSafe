@@ -1,0 +1,672 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-11-29",
+  "platforms": [
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "tagline": "Bảo vệ tài khoản cá nhân, tin nhắn Messenger và bài viết khỏi bị chiếm quyền.",
+      "officialHelpUrl": "https://www.facebook.com/help/privacy",
+      "securityCenterUrl": "https://www.facebook.com/help/148233965247823",
+      "brandColor": "#1877F2",
+      "keyFocus": "Xác thực 2 lớp · Trung tâm tài khoản · Cảnh báo đăng nhập"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "tagline": "Kiểm soát tài khoản riêng tư, bình luận video và bảo mật 2 bước.",
+      "officialHelpUrl": "https://support.tiktok.com/vi/safety-hc",
+      "securityCenterUrl": "https://support.tiktok.com/vi/account-and-privacy/account-security",
+      "brandColor": "#0F172A",
+      "keyFocus": "Xác minh 2 bước · Tài khoản riêng tư · Giới hạn tải video"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "tagline": "Chống lừa đảo DM, quản lý gắn thẻ ảnh và bảo vệ qua Accounts Center.",
+      "officialHelpUrl": "https://help.instagram.com/519522125107875",
+      "securityCenterUrl": "https://help.instagram.com/566810106808145",
+      "brandColor": "#E1306C",
+      "keyFocus": "Ứng dụng xác thực · Tài khoản riêng tư · Ẩn từ khóa nhạy cảm"
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "tagline": "Đồng bộ bảo mật từ Instagram và kiểm soát ai được nhắc tên, trả lời bạn.",
+      "officialHelpUrl": "https://help.instagram.com/179980294969821",
+      "securityCenterUrl": "https://help.instagram.com/566810106808145",
+      "brandColor": "#1E293B",
+      "keyFocus": "Hồ sơ riêng tư · Giới hạn trích dẫn · Bảo mật chung với Instagram"
+    },
+    {
+      "id": "x",
+      "name": "X (Twitter)",
+      "tagline": "Ngăn chiếm đoạt tài khoản qua SIM, bảo vệ bài đăng và tắt theo dõi vị trí.",
+      "officialHelpUrl": "https://help.x.com/en/safety-and-security",
+      "securityCenterUrl": "https://help.x.com/en/managing-your-account/two-factor-authentication",
+      "brandColor": "#0284C7",
+      "keyFocus": "Bảo vệ bài viết · 2FA qua App · Tắt chia sẻ vị trí & dữ liệu"
+    }
+  ],
+  "categories": [
+    {
+      "id": "auth",
+      "name": "Tài khoản & Xác thực",
+      "description": "Mật khẩu mạnh, xác thực 2 yếu tố (2FA), mã dự phòng và kiểm tra thiết bị lạ."
+    },
+    {
+      "id": "privacy",
+      "name": "Quyền riêng tư & Dữ liệu",
+      "description": "Ai xem được bài viết, danh sách bạn bè, vị trí địa lý và dữ liệu quảng cáo."
+    },
+    {
+      "id": "scam",
+      "name": "Phòng chống lừa đảo",
+      "description": "Nhận diện đường link giả mạo, tin nhắn mạo danh và ứng dụng thứ ba đáng ngờ."
+    },
+    {
+      "id": "interaction",
+      "name": "Kiểm soát tương tác",
+      "description": "Giới hạn bình luận, lọc từ khóa, duyệt gắn thẻ và ngăn người lạ nhắn tin."
+    }
+  ],
+  "synonymGroups": [
+    ["hack", "chiem doat", "mat nick", "bi vao trom", "nguoi la dang nhap", "xam nhap"],
+    ["2fa", "xac thuc 2 lop", "2 yeu to", "bao mat 2 lop", "xac minh 2 buoc", "otp", "authenticator"],
+    ["mat khau", "password", "pass", "doi mat khau", "quen mat khau", "khoa tai khoan"],
+    ["lua dao", "phishing", "link la", "link doc", "gia mao", "trung thuong", "ban quyen"],
+    ["rieng tu", "private", "an bai viet", "khoa trang ca nhan", "nguoi la xem", "cong khai"],
+    ["gan the", "tag", "binh luan", "comment", "lam phien", "nhan tin la", "dm", "chan"],
+    ["vi tri", "dinh vi", "gps", "check in", "chia se vi tri"],
+    ["email", "thu gia", "thong bao gia", "accounts center", "trung tam tai khoan"]
+  ],
+  "guides": [
+    {
+      "id": "fb-2fa-app",
+      "platformId": "facebook",
+      "categoryId": "auth",
+      "priority": "essential",
+      "title": "Bật xác thực 2 yếu tố (2FA) bằng ứng dụng thay cho SMS",
+      "quickSummary": "Ngay cả khi kẻ xấu biết mật khẩu của bạn, họ vẫn không thể đăng nhập nếu thiếu mã 6 số đổi liên tục mỗi 30 giây trên điện thoại của bạn.",
+      "whyItMatters": "Tin nhắn SMS có thể bị đánh cắp qua sim ghép hoặc bị xem trộm trên màn hình khóa. Meta khuyến nghị dùng ứng dụng tạo mã như Google Authenticator hoặc Duo Mobile để bảo vệ tài khoản chắc chắn hơn.",
+      "realWorldExample": "Bạn lỡ nhập mật khẩu vào một trang web giả mạo bình chọn giải thưởng. Nhờ đã bật 2FA qua ứng dụng, kẻ gian bị chặn đứng ở bước nhập mã xác nhận và bạn nhận được cảnh báo để đổi mật khẩu kịp thời.",
+      "steps": [
+        "Mở ứng dụng Facebook, chạm vào Menu (ảnh đại diện) rồi chọn Cài đặt & quyền riêng tư > Cài đặt.",
+        "Chọn Trung tâm tài khoản (Accounts Center) ở trên cùng, sau đó vào Mật khẩu và bảo mật.",
+        "Chọn Xác thực 2 yếu tố > chọn tài khoản Facebook của bạn.",
+        "Chọn Ứng dụng xác thực (được khuyến nghị), quét mã QR bằng Google Authenticator hoặc sao chép khóa thiết lập.",
+        "Vào lại mục Phương thức bổ sung > Mã khôi phục, lưu lại danh sách mã dự phòng ra giấy hoặc trình quản lý mật khẩu."
+      ],
+      "keywords": ["2fa", "xác thực 2 lớp", "bảo mật 2 lớp", "authenticator", "otp", "chống hack facebook", "mã khôi phục"],
+      "sources": [
+        {
+          "title": "Cách hoạt động của tính năng xác thực 2 yếu tố trên Facebook",
+          "publisher": "Trung tâm trợ giúp Facebook (Meta)",
+          "url": "https://www.facebook.com/help/148233965247823"
+        },
+        {
+          "title": "Bảo mật tài khoản qua Trung tâm tài khoản",
+          "publisher": "Meta Security Center",
+          "url": "https://www.facebook.com/help/283100488694834"
+        }
+      ],
+      "relatedChecklistId": "chk-fb-2fa"
+    },
+    {
+      "id": "fb-login-alerts-sessions",
+      "platformId": "facebook",
+      "categoryId": "auth",
+      "priority": "essential",
+      "title": "Kiểm tra nơi đã đăng nhập và bật cảnh báo thiết bị lạ",
+      "quickSummary": "Xem toàn bộ điện thoại, máy tính đang giữ phiên đăng nhập Facebook của bạn và đăng xuất ngay những thiết bị bạn không nhận ra.",
+      "whyItMatters": "Nếu bạn từng đăng nhập Facebook trên máy tính công cộng, tiệm net hoặc điện thoại cũ mà quên thoát, tài khoản vẫn mở sẵn. Bật cảnh báo giúp bạn biết ngay lập tức khi có ai đó cố mở tài khoản từ nơi khác.",
+      "realWorldExample": "Một tối bạn nhận được thông báo 'Có lượt đăng nhập từ trình duyệt Chrome tại tỉnh khác'. Nhờ bật cảnh báo đăng nhập, bạn bấm 'Đây không phải tôi' và đăng xuất tất cả thiết bị chỉ trong 10 giây.",
+      "steps": [
+        "Vào Cài đặt & quyền riêng tư > Cài đặt > Trung tâm tài khoản > Mật khẩu và bảo mật.",
+        "Chọn Nơi bạn đã đăng nhập và kiểm tra danh sách từng thiết bị kèm địa điểm.",
+        "Nếu thấy thiết bị lạ, chọn Chọn thiết bị để đăng xuất và tiến hành đổi mật khẩu ngay.",
+        "Quay lại Mật khẩu và bảo mật > Cảnh báo đăng nhập, bật thông báo trong ứng dụng và email."
+      ],
+      "keywords": ["thiết bị lạ", "đăng xuất từ xa", "cảnh báo đăng nhập", "bị vào trộm nick", "phiên đăng nhập"],
+      "sources": [
+        {
+          "title": "Xem lại nơi bạn đang đăng nhập Facebook",
+          "publisher": "Trung tâm trợ giúp Facebook (Meta)",
+          "url": "https://www.facebook.com/help/211990645501187"
+        },
+        {
+          "title": "Nhận cảnh báo về những lần đăng nhập không nhận ra",
+          "publisher": "Trung tâm trợ giúp Facebook (Meta)",
+          "url": "https://www.facebook.com/help/162968940433354"
+        }
+      ],
+      "relatedChecklistId": "chk-fb-sessions"
+    },
+    {
+      "id": "fb-privacy-checkup",
+      "platformId": "facebook",
+      "categoryId": "privacy",
+      "priority": "essential",
+      "title": "Khóa thông tin cá nhân và kiểm soát ai xem được bài viết",
+      "quickSummary": "Chuyển bài viết mặc định sang chế độ Bạn bè, ẩn số điện thoại, ngày sinh và danh sách bạn bè khỏi người lạ.",
+      "whyItMatters": "Kẻ xấu thường thu thập ngày sinh, số điện thoại và ảnh công khai để giả danh bạn nhắn tin vay tiền người thân hoặc dò mật khẩu.",
+      "realWorldExample": "Nhiều tài khoản giả mạo lấy ảnh đại diện và danh sách bạn bè công khai của nạn nhân để nhắn tin cho từng người trong danh sách nhờ chuyển khoản gấp.",
+      "steps": [
+        "Mở Facebook > Cài đặt & quyền riêng tư > Kiểm tra quyền riêng tư (Privacy Checkup).",
+        "Chọn mục Ai có thể nhìn thấy nội dung bạn chia sẻ: đặt Email, Số điện thoại, Ngày sinh và Danh sách bạn bè thành 'Chỉ mình tôi'.",
+        "Đặt đối tượng mặc định cho bài viết tương lai thành 'Bạn bè' thay vì 'Công khai'.",
+        "Trong mục Cách mọi người tìm và liên hệ với bạn, tắt cho phép công cụ tìm kiếm bên ngoài (như Google) liên kết tới trang cá nhân."
+      ],
+      "keywords": ["quyền riêng tư", "ẩn bạn bè", "ẩn số điện thoại", "khóa trang cá nhân", "bài viết bạn bè", "privacy checkup"],
+      "sources": [
+        {
+          "title": "Kiểm tra quyền riêng tư trên Facebook",
+          "publisher": "Trung tâm trợ giúp Facebook (Meta)",
+          "url": "https://www.facebook.com/help/443357099140264"
+        }
+      ],
+      "relatedChecklistId": "chk-fb-privacy"
+    },
+    {
+      "id": "fb-phishing-official-emails",
+      "platformId": "facebook",
+      "categoryId": "scam",
+      "priority": "essential",
+      "title": "Phân biệt email giả mạo Meta và kiểm tra thư thật từ Facebook",
+      "quickSummary": "Không bấm vào link trong tin nhắn/email dọa 'Tài khoản vi phạm bản quyền sẽ bị khóa sau 24h'. Hãy kiểm tra trực tiếp trong Trung tâm tài khoản.",
+      "whyItMatters": "Chiêu lừa gửi email hoặc tin nhắn Messenger mạo danh 'Đội ngũ hỗ trợ Meta' là nguyên nhân hàng đầu khiến người dùng phổ thông tự tay giao nộp mật khẩu và mã OTP.",
+      "realWorldExample": "Bạn nhận được email báo 'Fanpage/Tài khoản của bạn vi phạm tiêu chuẩn cộng đồng, bấm vào đây để kháng nghị'. Thực chất đường link dẫn tới trang web có tên miền lạ nhằm đánh cắp đăng nhập.",
+      "steps": [
+        "Tuyệt đối không đăng nhập lại Facebook qua đường link trong email, tin nhắn lạ hay phần bình luận.",
+        "Mở ứng dụng Facebook chính thức > Cài đặt > Trung tâm tài khoản > Mật khẩu và bảo mật > Email gần đây.",
+        "Tại đây hiển thị toàn bộ email thật mà Meta đã gửi cho bạn. Nếu không thấy email đó ở đây, chắc chắn đó là thư lừa đảo.",
+        "Kiểm tra thêm mục Cài đặt > Ứng dụng và trang web để gỡ bỏ các trò chơi, app bói toán từng cấp quyền."
+      ],
+      "keywords": ["lừa đảo", "email giả", "kháng nghị vi phạm", "link lạ", "phishing", "ứng dụng thứ ba"],
+      "sources": [
+        {
+          "title": "Kiểm tra email gần đây từ Facebook trong Trung tâm tài khoản",
+          "publisher": "Trung tâm trợ giúp Facebook (Meta)",
+          "url": "https://www.facebook.com/help/1956527391029758"
+        },
+        {
+          "title": "Nhận biết và tránh các trò lừa đảo trực tuyến",
+          "publisher": "Trung tâm trợ giúp Facebook (Meta)",
+          "url": "https://www.facebook.com/help/203305893040179"
+        }
+      ],
+      "relatedChecklistId": "chk-fb-apps"
+    },
+    {
+      "id": "tiktok-2step",
+      "platformId": "tiktok",
+      "categoryId": "auth",
+      "priority": "essential",
+      "title": "Bật Xác minh 2 bước (2-Step Verification) trên TikTok",
+      "quickSummary": "Yêu cầu mã xác nhận qua ứng dụng xác thực cùng email hoặc số điện thoại mỗi khi đăng nhập TikTok trên thiết bị mới.",
+      "whyItMatters": "Tài khoản TikTok thường gắn liền với lịch sử xem, tin nhắn, ví xu hoặc TikTok Shop. Bật ít nhất 2 phương thức xác minh giúp bạn không bị mất kênh ngay cả khi lộ mật khẩu.",
+      "realWorldExample": "Bạn dùng chung một mật khẩu cho nhiều trang web. Khi một trang khác bị lộ dữ liệu, kẻ xấu thử đăng nhập TikTok của bạn nhưng bị chặn lại nhờ lớp xác minh thứ hai.",
+      "steps": [
+        "Mở TikTok, vào Hồ sơ > chạm biểu tượng Menu (3 gạch ngang ở góc trên bên phải).",
+        "Chọn Cài đặt và quyền riêng tư > Bảo mật và quyền (hoặc Tài khoản > Bảo mật).",
+        "Chọn Xác minh 2 bước (2-Step Verification).",
+        "Chọn ít nhất 2 phương thức gồm Ứng dụng xác thực (Google/Microsoft Authenticator) và Email hoặc Số điện thoại, rồi xác nhận bật."
+      ],
+      "keywords": ["tiktok 2fa", "xác minh 2 bước tiktok", "bảo mật tiktok", "chống mất kênh tiktok"],
+      "sources": [
+        {
+          "title": "Xác minh 2 bước và bảo mật tài khoản TikTok",
+          "publisher": "Trung tâm Hỗ trợ TikTok",
+          "url": "https://support.tiktok.com/vi/account-and-privacy/account-security/how-to-set-up-2-step-verification"
+        }
+      ],
+      "relatedChecklistId": "chk-tt-2fa"
+    },
+    {
+      "id": "tiktok-private-downloads",
+      "platformId": "tiktok",
+      "categoryId": "privacy",
+      "priority": "recommended",
+      "title": "Thiết lập tài khoản riêng tư và chặn người lạ tải video của bạn",
+      "quickSummary": "Chủ động chọn ai được xem video cá nhân, tắt gợi ý tài khoản cho người trong danh bạ và ngăn người lạ tải xuống video gia đình.",
+      "whyItMatters": "Theo mặc định, video đăng lên TikTok có thể được tải về và chia sẻ lại ở nơi khác. Nếu bạn chỉ dùng TikTok để lưu kỷ niệm gia đình hoặc giải trí nhẹ nhàng, bật riêng tư giúp kiểm soát hoàn toàn người xem.",
+      "realWorldExample": "Video quay con nhỏ hoặc không gian nhà ở bị người lạ tải về đăng lại trên nền tảng khác. Tắt nút 'Tải về' và bật 'Tài khoản riêng tư' ngăn chặn rủi ro này ngay từ đầu.",
+      "steps": [
+        "Vào Hồ sơ > Menu (3 gạch) > Cài đặt và quyền riêng tư > Quyền riêng tư.",
+        "Bật Tài khoản riêng tư nếu bạn chỉ muốn người mình phê duyệt xem video.",
+        "Trong mục Đề xuất tài khoản của bạn cho người khác, tắt các tùy chọn không cần thiết như Danh bạ hoặc Bạn bè trên Facebook.",
+        "Cuộn xuống phần Lượt tải về, chuyển sang Tắt để người khác không tải video của bạn về máy."
+      ],
+      "keywords": ["tài khoản riêng tư tiktok", "chặn tải video", "ẩn danh bạ tiktok", "quyền riêng tư"],
+      "sources": [
+        {
+          "title": "Tài khoản riêng tư và công khai trên TikTok",
+          "publisher": "Trung tâm Hỗ trợ TikTok",
+          "url": "https://support.tiktok.com/vi/account-and-privacy/account-privacy-settings/making-your-account-public-or-private"
+        }
+      ],
+      "relatedChecklistId": "chk-tt-privacy"
+    },
+    {
+      "id": "tiktok-comments-dm-scam",
+      "platformId": "tiktok",
+      "categoryId": "interaction",
+      "priority": "recommended",
+      "title": "Lọc bình luận spam, chặn tin nhắn lạ và giới hạn Duet/Stitch",
+      "quickSummary": "Tắt nhận tin nhắn từ người hoàn toàn xa lạ và bật bộ lọc từ khóa để ngăn bình luận lừa đảo việc nhẹ lương cao.",
+      "whyItMatters": "Trên TikTok thường xuất hiện tài khoản ảo nhắn tin dụ làm cộng tác viên, tặng quà hoặc để lại bình luận gắn link độc hại dưới video của bạn.",
+      "realWorldExample": "Một tài khoản lạ nhắn tin qua TikTok mời nhận hoa hồng xem video hoặc bấm link nhận quà. Đặt Tin nhắn trực tiếp về 'Chỉ bạn bè' sẽ chặn toàn bộ các tin nhắn làm phiền này.",
+      "steps": [
+        "Vào Cài đặt và quyền riêng tư > Quyền riêng tư > Tin nhắn trực tiếp.",
+        "Đặt mục Ai có thể gửi tin nhắn cho bạn thành 'Bạn bè' (những người theo dõi lẫn nhau) hoặc 'Không ai cả'.",
+        "Vào mục Bình luận > bật Lọc tất cả bình luận hoặc thêm danh sách từ khóa spam muốn ẩn tự động.",
+        "Điều chỉnh mục Duet và Ghép nối (Stitch) sang 'Bạn bè' hoặc 'Chỉ mình tôi' để tránh bị cắt ghép hình ảnh ngoài ý muốn."
+      ],
+      "keywords": ["tin nhắn lạ tiktok", "lọc bình luận", "chặn duet", "spam tiktok", "việc nhẹ lương cao"],
+      "sources": [
+        {
+          "title": "Quản lý quyền riêng tư tin nhắn và bình luận trên TikTok",
+          "publisher": "Trung tâm Hỗ trợ TikTok",
+          "url": "https://support.tiktok.com/vi/safety-hc"
+        }
+      ],
+      "relatedChecklistId": "chk-tt-dm"
+    },
+    {
+      "id": "ig-2fa-accounts-center",
+      "platformId": "instagram",
+      "categoryId": "auth",
+      "priority": "essential",
+      "title": "Bảo vệ Instagram bằng Xác thực 2 yếu tố và kiểm tra email chính chủ",
+      "quickSummary": "Kích hoạt mã xác thực qua ứng dụng trên Instagram và luôn dùng tính năng 'Email từ Instagram' để vạch trần thư giả mạo.",
+      "whyItMatters": "Instagram là mục tiêu phổ biến của các vụ lừa đảo 'tặng tích xanh' hoặc 'báo cáo vi phạm bản quyền'. Kẻ gian thường nhắm vào tài khoản có nhiều ảnh kỷ niệm để đòi tiền chuộc.",
+      "realWorldExample": "Bạn nhận được tin nhắn DM tự xưng bộ phận bản quyền Instagram yêu cầu điền mật khẩu vào form. Chỉ cần mở mục 'Email từ Instagram' trong Cài đặt, bạn sẽ biết ngay đó là tin giả.",
+      "steps": [
+        "Mở Instagram > trang Cá nhân > chạm Menu (3 gạch góc trên bên phải) > Cài đặt và quyền riêng tư.",
+        "Chọn Trung tâm tài khoản > Mật khẩu và bảo mật > Xác thực 2 yếu tố.",
+        "Chọn tài khoản Instagram và ưu tiên thiết lập qua Ứng dụng xác thực (Authenticator), lưu lại mã dự phòng.",
+        "Để kiểm tra email nghi ngờ giả mạo: vào Trung tâm tài khoản > Mật khẩu và bảo mật > Email gần đây."
+      ],
+      "keywords": ["instagram 2fa", "bảo mật instagram", "tích xanh giả", "lừa đảo instagram", "mã dự phòng"],
+      "sources": [
+        {
+          "title": "Thiết lập xác thực 2 yếu tố trên Instagram",
+          "publisher": "Trung tâm trợ giúp Instagram",
+          "url": "https://help.instagram.com/566810106808145"
+        },
+        {
+          "title": "Giữ an toàn cho tài khoản Instagram của bạn",
+          "publisher": "Trung tâm trợ giúp Instagram",
+          "url": "https://help.instagram.com/369001149843369"
+        }
+      ],
+      "relatedChecklistId": "chk-ig-2fa"
+    },
+    {
+      "id": "ig-private-story-activity",
+      "platformId": "instagram",
+      "categoryId": "privacy",
+      "priority": "recommended",
+      "title": "Kiểm soát tài khoản riêng tư, Story và Trạng thái hoạt động",
+      "quickSummary": "Ẩn chấm xanh 'Đang hoạt động', giới hạn người xem Story qua danh sách Bạn thân (Close Friends) và bật Chế độ riêng tư nếu cần.",
+      "whyItMatters": "Việc hiển thị trạng thái trực tuyến liên tục hoặc để người lạ xem Story gắn địa điểm quán quen có thể làm lộ lịch sinh hoạt hàng ngày của bạn.",
+      "realWorldExample": "Khi đăng Story check-in tại địa điểm cụ thể ở chế độ công khai, bất kỳ tài khoản lạ nào cũng có thể biết vị trí hiện tại của bạn.",
+      "steps": [
+        "Vào Cài đặt và quyền riêng tư > Quyền riêng tư tài khoản > bật Tài khoản riêng tư nếu chỉ muốn người được duyệt theo dõi.",
+        "Vào Tin nhắn và lượt trả lời tin > Hiển thị trạng thái hoạt động > tắt nếu không muốn người khác thấy bạn đang online.",
+        "Trong mục Ẩn tin (Hide story and live), chọn ẩn Story với những người không thân thiết hoặc dùng danh sách Bạn thân."
+      ],
+      "keywords": ["instagram riêng tư", "ẩn trạng thái online", "bạn thân story", "ẩn vị trí instagram"],
+      "sources": [
+        {
+          "title": "Chuyển tài khoản Instagram sang riêng tư hoặc công khai",
+          "publisher": "Trung tâm trợ giúp Instagram",
+          "url": "https://help.instagram.com/448523408565555"
+        }
+      ],
+      "relatedChecklistId": "chk-ig-privacy"
+    },
+    {
+      "id": "ig-hidden-words-tags",
+      "platformId": "instagram",
+      "categoryId": "interaction",
+      "priority": "recommended",
+      "title": "Duyệt thẻ gắn tên (Tag), lọc Từ bị ẩn và chặn tin nhắn nhóm lạ",
+      "quickSummary": "Không để người lạ tự ý gắn thẻ bạn vào bài viết cờ bạc/quảng cáo và tự động ẩn bình luận chứa từ ngữ độc hại.",
+      "whyItMatters": "Người dùng Instagram rất hay bị gắn thẻ vào các bài đăng lừa đảo hoặc bị kéo vào nhóm chat spam tiền ảo.",
+      "realWorldExample": "Bạn bỗng dưng bị tag vào một ảnh quảng cáo cá độ khiến bạn bè hiểu nhầm. Bật tính năng 'Phê duyệt thẻ thủ công' sẽ chấm dứt hoàn toàn tình trạng này.",
+      "steps": [
+        "Vào Cài đặt và quyền riêng tư > Thẻ và lượt nhắc > bật Phê duyệt thẻ thủ công.",
+        "Đặt mục Ai có thể gắn thẻ bạn và Ai có thể nhắc đến bạn thành 'Những người bạn theo dõi'.",
+        "Vào mục Từ bị ẩn (Hidden Words) > bật Ẩn bình luận và Ẩn yêu cầu tin nhắn có chứa từ phản cảm hoặc từ khóa spam bạn tự thêm.",
+        "Vào Tin nhắn và lượt trả lời tin > Kiểm soát tin nhắn > chọn Không nhận yêu cầu từ người lạ hoặc Chỉ những người bạn theo dõi cho nhóm chat."
+      ],
+      "keywords": ["bị tag quảng cáo", "lọc bình luận instagram", "nhóm chat spam", "từ bị ẩn", "duyệt gắn thẻ"],
+      "sources": [
+        {
+          "title": "Quản lý thẻ và lượt nhắc trên Instagram",
+          "publisher": "Trung tâm trợ giúp Instagram",
+          "url": "https://help.instagram.com/627963287377328"
+        },
+        {
+          "title": "Ẩn bình luận và yêu cầu tin nhắn không mong muốn bằng Từ bị ẩn",
+          "publisher": "Trung tâm trợ giúp Instagram",
+          "url": "https://help.instagram.com/700284123459336"
+        }
+      ],
+      "relatedChecklistId": "chk-ig-tags"
+    },
+    {
+      "id": "threads-shared-auth",
+      "platformId": "threads",
+      "categoryId": "auth",
+      "priority": "essential",
+      "title": "Hiểu cơ chế đăng nhập liên kết giữa Threads và Instagram",
+      "quickSummary": "Threads dùng chung tài khoản và lớp bảo mật với Instagram. Bảo vệ Instagram chính là bảo vệ luôn tài khoản Threads của bạn.",
+      "whyItMatters": "Nhiều người nghĩ Threads là ứng dụng tách biệt nên không để ý rằng nếu tài khoản Instagram bị chiếm đoạt hoặc mất mật khẩu, kẻ xấu cũng truy cập được toàn bộ Threads.",
+      "realWorldExample": "Khi bật 2FA trong Trung tâm tài khoản Meta cho Instagram, lớp bảo vệ này tự động áp dụng khi bạn đăng nhập Threads trên điện thoại mới.",
+      "steps": [
+        "Mở ứng dụng Threads > vào Hồ sơ > chạm Menu (2 gạch ngang ở góc trên bên phải).",
+        "Chọn Tài khoản > Bảo mật (hoặc Trung tâm tài khoản) để kiểm tra xem Xác thực 2 yếu tố đã bật cho tài khoản liên kết chưa.",
+        "Thường xuyên kiểm tra mục Nơi bạn đã đăng nhập trong Trung tâm tài khoản Meta để phát hiện phiên truy cập lạ."
+      ],
+      "keywords": ["bảo mật threads", "liên kết instagram threads", "đăng nhập threads", "2fa threads"],
+      "sources": [
+        {
+          "title": "Bảo mật và quản lý tài khoản Threads qua Trung tâm tài khoản",
+          "publisher": "Trung tâm trợ giúp Instagram & Threads",
+          "url": "https://help.instagram.com/179980294969821"
+        }
+      ],
+      "relatedChecklistId": "chk-th-2fa"
+    },
+    {
+      "id": "threads-private-mentions",
+      "platformId": "threads",
+      "categoryId": "privacy",
+      "priority": "recommended",
+      "title": "Đặt hồ sơ Threads riêng tư và giới hạn lượt nhắc, trích dẫn",
+      "quickSummary": "Threads mặc định ưu tiên thảo luận mở; bạn có thể chuyển sang Hồ sơ riêng tư và chỉ cho phép người theo dõi nhắc tên hoặc trích dẫn bài viết.",
+      "whyItMatters": "Một bài đăng chia sẻ cảm xúc cá nhân trên Threads có thể bất ngờ lan truyền rộng nếu mở công khai hoàn toàn. Giới hạn lượt trích dẫn giúp tránh tranh cãi không mong muốn.",
+      "realWorldExample": "Bạn muốn tâm sự nhẹ nhàng với bạn bè thân nhưng ngại người lạ chụp màn hình hoặc trích dẫn công kích. Bật 'Hồ sơ riêng tư' và chọn người được phép trả lời sẽ giữ không gian an toàn.",
+      "steps": [
+        "Mở Threads > Hồ sơ > Menu (2 gạch) > Quyền riêng tư.",
+        "Bật Hồ sơ riêng tư nếu chỉ muốn người được bạn chấp thuận xem và tương tác bài viết.",
+        "Vào mục Lượt nhắc (Mentions) > chọn 'Trang cá nhân bạn theo dõi' hoặc 'Không ai cả'.",
+        "Tại từng bài đăng mới, chạm vào dòng 'Bất kỳ ai cũng có thể trả lời và trích dẫn' để thu hẹp xuống 'Trang cá nhân bạn theo dõi' hoặc 'Chỉ những người được nhắc đến'."
+      ],
+      "keywords": ["threads riêng tư", "giới hạn trả lời threads", "trích dẫn threads", "lượt nhắc threads"],
+      "sources": [
+        {
+          "title": "Cài đặt quyền riêng tư trên Threads",
+          "publisher": "Trung tâm trợ giúp Threads (Meta)",
+          "url": "https://help.instagram.com/309725465390510"
+        }
+      ],
+      "relatedChecklistId": "chk-th-privacy"
+    },
+    {
+      "id": "threads-hidden-words",
+      "platformId": "threads",
+      "categoryId": "interaction",
+      "priority": "recommended",
+      "title": "Ẩn từ khóa tiêu cực và đồng bộ danh sách chặn trên Threads",
+      "quickSummary": "Sử dụng bộ lọc Từ bị ẩn và tính năng Chặn/Hạn chế để giữ bảng tin Threads lành mạnh, không bị làm phiền.",
+      "whyItMatters": "Khi thảo luận trên Threads, bạn dễ gặp các bình luận công kích hoặc spam link bán hàng. Lọc từ khóa tự động giúp bạn không phải tự tay xóa từng bình luận.",
+      "realWorldExample": "Bạn chặn một tài khoản quấy rối trên Threads thì tài khoản đó cũng bị chặn đồng bộ trên Instagram, giúp tránh việc họ chuyển sang nhắn tin làm phiền ở ứng dụng kia.",
+      "steps": [
+        "Vào Threads > Hồ sơ > Menu > Quyền riêng tư > Từ bị ẩn (Hidden Words).",
+        "Bật lọc từ ngữ phản cảm và thêm danh sách từ khóa tùy chỉnh muốn ẩn khỏi phần trả lời.",
+        "Khi gặp tài khoản làm phiền, chạm biểu tượng dấu 3 chấm ở bài viết để chọn Chặn hoặc Hạn chế (Restrict)."
+      ],
+      "keywords": ["chặn trên threads", "ẩn từ khóa threads", "lọc bình luận threads", "hạn chế người lạ"],
+      "sources": [
+        {
+          "title": "Kiểm soát nội dung và từ bị ẩn trên Threads",
+          "publisher": "Trung tâm trợ giúp Threads (Meta)",
+          "url": "https://help.instagram.com/515230437301944"
+        }
+      ],
+      "relatedChecklistId": "chk-th-privacy"
+    },
+    {
+      "id": "x-2fa-auth-app",
+      "platformId": "x",
+      "categoryId": "auth",
+      "priority": "essential",
+      "title": "Dùng Ứng dụng xác thực (2FA) miễn phí và an toàn trên X",
+      "quickSummary": "Trên nền tảng X, xác thực 2FA qua SMS chỉ dành cho tài khoản trả phí, nhưng Ứng dụng xác thực (Authenticator App) hoàn toàn miễn phí và bảo mật hơn nhiều.",
+      "whyItMatters": "Tài khoản X rất hay bị chiếm đoạt để đăng bài quảng cáo tiền ảo lừa đảo. Việc bật 2FA bằng ứng dụng xác thực vừa miễn phí cho mọi người dùng phổ thông vừa chống được tấn công đánh cắp SIM.",
+      "realWorldExample": "Kẻ xấu có được mật khẩu cũ của bạn từ một vụ lộ dữ liệu khác và định dùng nick X của bạn đi spam. Nhờ ứng dụng xác thực và mã dự phòng được lưu kỹ, tài khoản vẫn an toàn.",
+      "steps": [
+        "Mở X > chạm ảnh đại diện > Cài đặt và hỗ trợ > Cài đặt và quyền riêng tư.",
+        "Chọn Bảo mật và quyền truy cập tài khoản (Security and account access) > Bảo mật > Xác thực hai yếu tố.",
+        "Tích chọn Ứng dụng xác thực (Authentication app) và quét mã QR bằng Google Authenticator hoặc Authy.",
+        "Lưu lại Mã sao lưu (Backup code) phòng trường hợp bạn đổi hoặc mất điện thoại."
+      ],
+      "keywords": ["x 2fa", "twitter 2fa", "xác thực 2 yếu tố x", "bảo mật x", "bảo mật twitter"],
+      "sources": [
+        {
+          "title": "Cách sử dụng xác thực hai yếu tố trên X",
+          "publisher": "Trung tâm trợ giúp X",
+          "url": "https://help.x.com/en/managing-your-account/two-factor-authentication"
+        }
+      ],
+      "relatedChecklistId": "chk-x-2fa"
+    },
+    {
+      "id": "x-protect-posts-location",
+      "platformId": "x",
+      "categoryId": "privacy",
+      "priority": "recommended",
+      "title": "Bảo vệ bài đăng (Protect your posts) và tắt chia sẻ vị trí",
+      "quickSummary": "Khóa bài đăng để chỉ người được duyệt mới xem được, đồng thời tắt gắn thẻ vị trí địa lý và hạn chế chia sẻ dữ liệu cá nhân.",
+      "whyItMatters": "Mặc định mọi bài đăng trên X đều công khai cho cả thế giới xem và có thể bị tìm thấy qua công cụ tìm kiếm. Tắt vị trí giúp không lộ nơi ở hay nơi làm việc.",
+      "realWorldExample": "Bạn chỉ muốn dùng X để theo dõi tin tức và trao đổi với một nhóm bạn nhỏ. Bật 'Bảo vệ bài đăng của bạn' giúp ẩn toàn bộ bài viết và lượt thích khỏi người lạ.",
+      "steps": [
+        "Vào Cài đặt và quyền riêng tư > Quyền riêng tư và an toàn (Privacy and safety).",
+        "Chọn Đối tượng và gắn thẻ (Audience, media and tagging) > bật Bảo vệ bài đăng của bạn (Protect your posts) nếu muốn dùng chế độ riêng tư.",
+        "Vào mục Thông tin vị trí (Location information) > bỏ chọn Thêm thông tin vị trí vào bài đăng.",
+        "Kiểm tra thêm mục Chia sẻ dữ liệu và cá nhân hóa để tắt chia sẻ dữ liệu không cần thiết với đối tác quảng cáo."
+      ],
+      "keywords": ["khóa bài viết x", "protect your posts", "tắt vị trí x", "riêng tư twitter"],
+      "sources": [
+        {
+          "title": "Cách đặt tài khoản X ở chế độ riêng tư hoặc công khai",
+          "publisher": "Trung tâm trợ giúp X",
+          "url": "https://help.x.com/en/safety-and-security/how-to-make-x-private-and-public"
+        }
+      ],
+      "relatedChecklistId": "chk-x-privacy"
+    },
+    {
+      "id": "x-dm-connected-apps",
+      "platformId": "x",
+      "categoryId": "scam",
+      "priority": "essential",
+      "title": "Chặn tin nhắn DM spam và thu hồi ứng dụng kết nối đáng ngờ trên X",
+      "quickSummary": "Đặt chế độ chỉ nhận tin nhắn từ người bạn theo dõi và thường xuyên gỡ bỏ quyền truy cập của các ứng dụng web lạ từng liên kết vào X.",
+      "whyItMatters": "Nhiều website bên ngoài yêu cầu 'Đăng nhập bằng X' có thể xin quyền tự động đăng bài hoặc đọc tin nhắn nếu bạn không kiểm tra kỹ và thu hồi quyền sau khi dùng.",
+      "realWorldExample": "Tài khoản X bỗng tự động đăng lại các bài quảng cáo lạ dù bạn không hề bấm. Nguyên nhân thường do một ứng dụng liên kết cũ vẫn giữ quyền đăng bài.",
+      "steps": [
+        "Vào Cài đặt và quyền riêng tư > Quyền riêng tư và an toàn > Tin nhắn trực tiếp (Direct Messages).",
+        "Chọn Chỉ cho phép yêu cầu tin nhắn từ những người bạn theo dõi (hoặc Người dùng đã xác minh nếu cần lọc chặt hơn).",
+        "Vào Bảo mật và quyền truy cập tài khoản > Ứng dụng và phiên > Ứng dụng đã kết nối.",
+        "Kiểm tra danh sách và bấm Thu hồi quyền truy cập (Revoke app permissions) với những ứng dụng bạn không còn sử dụng."
+      ],
+      "keywords": ["chặn dm x", "thu hồi ứng dụng x", "spam twitter", "ứng dụng kết nối x", "bị tự động đăng bài"],
+      "sources": [
+        {
+          "title": "Kết nối hoặc thu hồi ứng dụng bên thứ ba trên X",
+          "publisher": "Trung tâm trợ giúp X",
+          "url": "https://help.x.com/en/managing-your-account/connect-or-revoke-access-to-third-party-apps"
+        }
+      ],
+      "relatedChecklistId": "chk-x-apps"
+    }
+  ],
+  "checklist": [
+    {
+      "id": "chk-fb-2fa",
+      "platformId": "facebook",
+      "importance": "required",
+      "title": "Đã bật xác thực 2 yếu tố (2FA) bằng ứng dụng tạo mã",
+      "impactNote": "Ngăn chặn 99% nguy cơ mất nick ngay cả khi bị lộ mật khẩu.",
+      "howToCheck": "Trung tâm tài khoản > Mật khẩu và bảo mật > Xác thực 2 yếu tố.",
+      "guideId": "fb-2fa-app"
+    },
+    {
+      "id": "chk-fb-backup",
+      "platformId": "facebook",
+      "importance": "recommended",
+      "title": "Đã lưu mã khôi phục dự phòng ở nơi an toàn ngoài điện thoại",
+      "impactNote": "Giúp bạn tự lấy lại tài khoản nếu bị mất hoặc hỏng điện thoại.",
+      "howToCheck": "Xác thực 2 yếu tố > Phương thức bổ sung > Mã khôi phục.",
+      "guideId": "fb-2fa-app"
+    },
+    {
+      "id": "chk-fb-sessions",
+      "platformId": "facebook",
+      "importance": "required",
+      "title": "Đã kiểm tra Nơi đã đăng nhập & bật Cảnh báo thiết bị lạ",
+      "impactNote": "Phát hiện sớm nếu có người khác đang âm thầm mở tài khoản của bạn.",
+      "howToCheck": "Mật khẩu và bảo mật > Nơi bạn đã đăng nhập & Cảnh báo đăng nhập.",
+      "guideId": "fb-login-alerts-sessions"
+    },
+    {
+      "id": "chk-fb-privacy",
+      "platformId": "facebook",
+      "importance": "recommended",
+      "title": "Đã ẩn Số điện thoại, Ngày sinh và Danh sách bạn bè khỏi người lạ",
+      "impactNote": "Giảm nguy cơ kẻ xấu thu thập thông tin để giả danh lừa người thân.",
+      "howToCheck": "Kiểm tra quyền riêng tư > Ai có thể nhìn thấy nội dung bạn chia sẻ.",
+      "guideId": "fb-privacy-checkup"
+    },
+    {
+      "id": "chk-fb-apps",
+      "platformId": "facebook",
+      "importance": "recommended",
+      "title": "Đã rà soát và gỡ bỏ các Ứng dụng & trang web không dùng nữa",
+      "impactNote": "Ngăn các ứng dụng cũ hoặc web giải trí thu thập dữ liệu cá nhân.",
+      "howToCheck": "Cài đặt > Hoạt động của bạn > Ứng dụng và trang web.",
+      "guideId": "fb-phishing-official-emails"
+    },
+    {
+      "id": "chk-tt-2fa",
+      "platformId": "tiktok",
+      "importance": "required",
+      "title": "Đã bật Xác minh 2 bước (tối thiểu 2 phương thức) trên TikTok",
+      "impactNote": "Bảo vệ tài khoản và lịch sử hoạt động khi đăng nhập thiết bị mới.",
+      "howToCheck": "Cài đặt và quyền riêng tư > Bảo mật > Xác minh 2 bước.",
+      "guideId": "tiktok-2step"
+    },
+    {
+      "id": "chk-tt-privacy",
+      "platformId": "tiktok",
+      "importance": "recommended",
+      "title": "Đã kiểm tra quyền riêng tư video và tắt gợi ý qua Danh bạ",
+      "impactNote": "Kiểm soát ai xem được clip cá nhân và tránh bị làm phiền.",
+      "howToCheck": "Quyền riêng tư > Đề xuất tài khoản của bạn cho người khác.",
+      "guideId": "tiktok-private-downloads"
+    },
+    {
+      "id": "chk-tt-download",
+      "platformId": "tiktok",
+      "importance": "recommended",
+      "title": "Đã tắt cho phép người lạ tải xuống video cá nhân",
+      "impactNote": "Hạn chế tình trạng video đời tư bị tải về đăng lại trái phép.",
+      "howToCheck": "Quyền riêng tư > Lượt tải về > Tắt.",
+      "guideId": "tiktok-private-downloads"
+    },
+    {
+      "id": "chk-tt-dm",
+      "platformId": "tiktok",
+      "importance": "required",
+      "title": "Đã giới hạn Tin nhắn trực tiếp về 'Bạn bè' hoặc 'Không ai cả'",
+      "impactNote": "Chặn tin nhắn lừa đảo việc nhẹ lương cao và tài khoản giả mạo.",
+      "howToCheck": "Quyền riêng tư > Tin nhắn trực tiếp.",
+      "guideId": "tiktok-comments-dm-scam"
+    },
+    {
+      "id": "chk-ig-2fa",
+      "platformId": "instagram",
+      "importance": "required",
+      "title": "Đã bật 2FA qua Ứng dụng xác thực cho Instagram",
+      "impactNote": "Chống chiếm đoạt tài khoản qua chiêu trò lừa xác minh tích xanh.",
+      "howToCheck": "Trung tâm tài khoản > Mật khẩu và bảo mật > Xác thực 2 yếu tố.",
+      "guideId": "ig-2fa-accounts-center"
+    },
+    {
+      "id": "chk-ig-privacy",
+      "platformId": "instagram",
+      "importance": "recommended",
+      "title": "Đã cân nhắc Tài khoản riêng tư & tắt Trạng thái hoạt động",
+      "impactNote": "Không để lộ thời điểm online và giới hạn người lạ xem Story.",
+      "howToCheck": "Cài đặt > Quyền riêng tư tài khoản & Hiển thị trạng thái hoạt động.",
+      "guideId": "ig-private-story-activity"
+    },
+    {
+      "id": "chk-ig-tags",
+      "platformId": "instagram",
+      "importance": "recommended",
+      "title": "Đã bật Phê duyệt thẻ gắn tên thủ công",
+      "impactNote": "Tránh bị gắn thẻ vào ảnh quảng cáo rác, lừa đảo cờ bạc.",
+      "howToCheck": "Cài đặt > Thẻ và lượt nhắc > Phê duyệt thẻ thủ công.",
+      "guideId": "ig-hidden-words-tags"
+    },
+    {
+      "id": "chk-ig-hidden",
+      "platformId": "instagram",
+      "importance": "recommended",
+      "title": "Đã bật bộ lọc Từ bị ẩn cho bình luận và yêu cầu tin nhắn",
+      "impactNote": "Tự động lọc bỏ bình luận spam và tin nhắn quấy rối.",
+      "howToCheck": "Cài đặt > Từ bị ẩn (Hidden Words).",
+      "guideId": "ig-hidden-words-tags"
+    },
+    {
+      "id": "chk-th-2fa",
+      "platformId": "threads",
+      "importance": "required",
+      "title": "Đã kiểm tra bảo mật chung Instagram trong Trung tâm tài khoản",
+      "impactNote": "Đảm bảo lớp 2FA bảo vệ đồng thời cả Instagram và Threads.",
+      "howToCheck": "Threads > Menu > Tài khoản > Bảo mật.",
+      "guideId": "threads-shared-auth"
+    },
+    {
+      "id": "chk-th-privacy",
+      "platformId": "threads",
+      "importance": "recommended",
+      "title": "Đã cấu hình Lượt nhắc & lọc Từ bị ẩn trên Threads",
+      "impactNote": "Kiểm soát ai được phép gắn tên, trích dẫn bài đăng của bạn.",
+      "howToCheck": "Threads > Menu > Quyền riêng tư > Lượt nhắc & Từ bị ẩn.",
+      "guideId": "threads-private-mentions"
+    },
+    {
+      "id": "chk-x-2fa",
+      "platformId": "x",
+      "importance": "required",
+      "title": "Đã bật 2FA qua Ứng dụng xác thực trên X",
+      "impactNote": "Miễn phí và an toàn, tránh bị chiếm quyền đăng spam tiền ảo.",
+      "howToCheck": "Cài đặt > Bảo mật và quyền truy cập > Xác thực hai yếu tố.",
+      "guideId": "x-2fa-auth-app"
+    },
+    {
+      "id": "chk-x-privacy",
+      "platformId": "x",
+      "importance": "recommended",
+      "title": "Đã tắt gắn thông tin Vị trí và kiểm tra quyền riêng tư bài đăng",
+      "impactNote": "Không để lộ tọa độ địa lý khi chia sẻ bài viết.",
+      "howToCheck": "Quyền riêng tư và an toàn > Thông tin vị trí.",
+      "guideId": "x-protect-posts-location"
+    },
+    {
+      "id": "chk-x-apps",
+      "platformId": "x",
+      "importance": "required",
+      "title": "Đã giới hạn Tin nhắn trực tiếp & thu hồi Ứng dụng kết nối cũ",
+      "impactNote": "Ngăn tin nhắn spam và ứng dụng lạ tự ý đăng bài thay bạn.",
+      "howToCheck": "Bảo mật > Ứng dụng và phiên > Ứng dụng đã kết nối.",
+      "guideId": "x-dm-connected-apps"
+    }
+  ]
+}

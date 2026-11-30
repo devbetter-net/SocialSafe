@@ -1,0 +1,6 @@
+{
+  "name": "KhiênSố — Hướng Dẫn Bảo Mật Mạng Xã Hội",
+  "description": "Dashboard trực quan giúp người dùng phổ thông hiểu và tự kiểm tra bảo mật trên Facebook, TikTok, Instagram, Threads và X.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
